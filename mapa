@@ -1,0 +1,115 @@
+Inventário de Habilidades
+
+Habilidades Técnicas (Hard Skills)
+
+Tecnologia
+Segurança cibernética
+Governança, risco e compliance
+Redes e Infraestrutura
+Criptografia
+Resposta a Incidentes
+
+Habilidades Comportamentais (Soft Skills)
+
+Comunicação clara (técnica e não técnica)
+Trabalho em equipe
+Ética e responsabilidade
+Atenção a detalhes
+Capacidade de aprendizado contínuo
+
+Cruzamento com Necessidades do Mercado
+
+Pentest e Red Teaming
+
+Testes de invasão em aplicações, redes, APIs e cloud.
+Muito requisitado para compliance e avaliação real de risco.
+Evolução para pentest contínuo e automatizado.
+
+Segurança em Nuvem (Cloud Security / CNAPP)
+
+Proteção de ambientes AWS, Azure e multicloud.
+Serviços de CSPM, CIEM, proteção de workloads e containers.
+Um dos segmentos que mais cresce no mundo.
+
+Zero Trust e Gestão de Identidade (IAM / ZTNA)
+
+Controle rigoroso de acesso, MFA, privilégio mínimo.
+Forte adoção após trabalho remoto e ataques internos.
+Base de arquiteturas modernas de segurança.
+
+Conscientização e Treinamento em Segurança
+
+Simulações de phishing e capacitação de usuários.
+Crescimento contínuo por causa do fator humano nos ataques.
+Serviço de baixo custo e alto impacto.
+
+PROPOSTA DE SERVIÇOS DE SEGURANÇA EM CLOUD
+Cliente: [Nome do Cliente]
+Projeto: Segurança da Informação em Ambiente Cloud
+Proponente: [Sua Empresa / Seu Nome]
+Data: [dd/mm/aaaa]
+Validade da Proposta: [30/60/90 dias]
+
+1. Apresentação
+A presente proposta tem como objetivo apresentar a prestação de serviços especializados em Segurança da Informação para Ambientes em Nuvem, visando proteger dados, aplicações e infraestruturas hospedadas em plataformas cloud, garantindo confidencialidade, integridade, disponibilidade e conformidade regulatória.
+
+2. Contexto e Desafios
+Com a crescente adoção de ambientes cloud e multicloud, surgem desafios como:
+
+Exposição de dados sensíveis
+Configurações incorretas de serviços em nuvem
+Acessos não autorizados
+Falta de visibilidade e monitoramento contínuo
+Exigências regulatórias (LGPD, normas internas, auditorias)
+
+Este serviço busca mitigar esses riscos por meio de controles técnicos, processos e monitoramento contínuo.
+
+3. Escopo dos Serviços
+3.1 Avaliação de Segurança em Cloud (Cloud Security Assessment)
+
+Análise da arquitetura atual em nuvem
+Identificação de riscos e vulnerabilidades
+Avaliação de configurações (IAM, redes, storage, serviços)
+Relatório técnico com recomendações priorizadas
+
+
+3.2 Implementação de Controles de Segurança
+
+Hardening de serviços cloud
+Configuração segura de redes virtuais, firewalls e gateways
+Gestão de identidade e acesso (IAM, MFA, privilégios mínimos)
+Proteção de dados (criptografia em repouso e em trânsito)
+
+
+3.3 Monitoramento e Detecção de Ameaças
+
+Monitoramento contínuo de eventos de segurança
+Análise de logs e alertas
+Detecção de comportamentos anômalos
+Integração com SOC / MDR (quando aplicável)
+
+
+3.4 Governança, Risco e Compliance (opcional)
+
+Apoio à adequação à LGPD
+Definição de políticas de segurança em cloud
+Suporte a auditorias e relatórios de conformidade
+Mapeamento de riscos e planos de mitigação
+
+
+3.5 Suporte e Resposta a Incidentes (opcional)
+
+Apoio técnico em incidentes de segurança
+Contenção e mitigação de impactos
+Orientação para recuperação segura
+Relatório pós-incidente
+
+
+4. Plataformas Atendidas
+
+✅ AWS
+✅ Microsoft Azure
+✅ Google Cloud Platform (GCP)
+✅ Ambientes híbridos e multicloud
+
+(A definir conforme o ambiente do cliente)
